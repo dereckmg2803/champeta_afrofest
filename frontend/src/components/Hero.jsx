@@ -1,4 +1,5 @@
 import { ChevronDown } from 'lucide-react';
+import { VinylDisc, Sparkle, MusicNote, WavePattern, DancingCouple } from './CartagenaIllustrations';
 
 export const Hero = () => {
   const scrollToSection = (e, href) => {
@@ -15,33 +16,51 @@ export const Hero = () => {
       data-testid="hero-section"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* Background Image */}
+      {/* Background with mural texture */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1733601375731-72c78e9fd421?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxhZnJvLWNvbG9tYmlhbiUyMGNoYW1wZXRhJTIwZGFuY2VycyUyMGVuZXJnZXRpYyUyMGZlc3RpdmFsJTIwY3Jvd2R8ZW58MHx8fHwxNzcxMjY2NzExfDA&ixlib=rb-4.1.0&q=85')`
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[var(--foreground)]/70 via-[var(--foreground)]/50 to-[var(--foreground)]/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[var(--foreground)]/80 via-[var(--foreground)]/60 to-[var(--foreground)]/90" />
       </div>
 
-      {/* Decorative elements */}
-      <div className="absolute top-20 left-10 w-20 h-20 bg-[var(--primary)] rounded-full opacity-60 blur-xl animate-float" />
-      <div className="absolute bottom-40 right-10 w-32 h-32 bg-[var(--secondary)] rounded-full opacity-40 blur-2xl animate-float" style={{ animationDelay: '1s' }} />
-      <div className="absolute top-1/3 right-1/4 w-16 h-16 bg-[var(--accent)] rounded-full opacity-50 blur-xl animate-float" style={{ animationDelay: '2s' }} />
+      {/* Decorative vinyl discs */}
+      <div className="absolute top-20 left-10 animate-float opacity-80 hidden md:block">
+        <VinylDisc size={80} className="drop-shadow-2xl" />
+      </div>
+      <div className="absolute bottom-32 right-8 animate-float opacity-70 hidden md:block" style={{ animationDelay: '1.5s' }}>
+        <VinylDisc size={60} />
+      </div>
+      
+      {/* Dancing couple */}
+      <div className="absolute bottom-20 left-16 animate-float opacity-60 hidden lg:block" style={{ animationDelay: '2s' }}>
+        <DancingCouple size={70} />
+      </div>
+
+      {/* Sparkles and music notes */}
+      <Sparkle size={24} className="absolute top-32 right-20 animate-pulse" color="var(--cartagena-yellow)" />
+      <Sparkle size={16} className="absolute top-48 left-1/4 animate-pulse" style={{ animationDelay: '0.5s' }} color="var(--cartagena-green)" />
+      <Sparkle size={20} className="absolute bottom-40 right-1/3 animate-pulse" style={{ animationDelay: '1s' }} color="var(--cartagena-red)" />
+      <MusicNote size={35} className="absolute top-40 right-1/4 animate-float hidden md:block" color="var(--cartagena-green)" />
+      <MusicNote size={25} className="absolute bottom-60 left-20 animate-float hidden md:block" style={{ animationDelay: '1s' }} color="var(--cartagena-yellow)" />
+
+      {/* Caribbean wave at bottom */}
+      <div className="absolute bottom-0 left-0 right-0 h-24">
+        <WavePattern className="w-full h-full" />
+      </div>
 
       {/* Content */}
       <div className="relative z-10 container-festival text-center px-4">
-        {/* Logo / Title */}
+        {/* Official Logo */}
         <div className="mb-6 animate-fade-in-up">
-          <h1 
-            data-testid="hero-title"
-            className="font-['Titan_One'] text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-white uppercase leading-none tracking-tight"
-          >
-            <span className="text-[var(--primary)]">Champeta</span>
-            <br />
-            <span className="text-[var(--secondary)]">AfroFest</span>
-          </h1>
+          <img 
+            src="https://customer-assets.emergentagent.com/job_fest-cartagena/artifacts/iboapxvi_Picture2.png"
+            alt="Champeta AfroFest"
+            data-testid="hero-logo"
+            className="h-40 sm:h-52 md:h-64 lg:h-72 w-auto mx-auto drop-shadow-2xl"
+          />
         </div>
 
         {/* Tagline */}
@@ -53,13 +72,13 @@ export const Hero = () => {
           El festival de la champeta más grande del Caribe
         </p>
 
-        {/* Date */}
+        {/* Date Badge */}
         <div 
           data-testid="hero-date"
-          className="inline-block mb-8 animate-fade-in-up"
+          className="inline-block mb-6 animate-fade-in-up"
           style={{ animationDelay: '0.3s' }}
         >
-          <span className="px-6 py-3 bg-[var(--accent)] text-white font-['Titan_One'] text-xl md:text-2xl uppercase tracking-wider border-2 border-white rounded-xl">
+          <span className="px-6 py-3 bg-[var(--cartagena-red)] text-white font-['Titan_One'] text-xl md:text-2xl uppercase tracking-wider border-2 border-[var(--cartagena-yellow)] rounded-xl shadow-lg">
             Next Version in 2026
           </span>
         </div>
@@ -67,10 +86,12 @@ export const Hero = () => {
         {/* Location */}
         <p 
           data-testid="hero-location"
-          className="text-white/80 text-base md:text-lg mb-10 animate-fade-in-up"
+          className="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up flex items-center justify-center gap-2"
           style={{ animationDelay: '0.4s' }}
         >
-          📍 Cartagena de Indias, Colombia
+          <span className="inline-block w-3 h-3 bg-[var(--cartagena-green)] rounded-full"></span>
+          Cartagena de Indias, Colombia
+          <span className="inline-block w-3 h-3 bg-[var(--cartagena-red)] rounded-full"></span>
         </p>
 
         {/* CTAs */}
@@ -82,7 +103,7 @@ export const Hero = () => {
             href="#entradas"
             onClick={(e) => scrollToSection(e, '#entradas')}
             data-testid="hero-cta-tickets"
-            className="px-8 py-4 bg-[var(--primary)] text-[var(--foreground)] font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl text-lg hover:bg-[var(--primary)]/90 transition-colors"
+            className="px-8 py-4 bg-[var(--cartagena-yellow)] text-[var(--foreground)] font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl text-lg hover:bg-[var(--cartagena-yellow)]/90 transition-colors"
           >
             Comprar Entradas
           </a>
@@ -90,7 +111,7 @@ export const Hero = () => {
             href="#sobre"
             onClick={(e) => scrollToSection(e, '#sobre')}
             data-testid="hero-cta-about"
-            className="px-8 py-4 bg-transparent text-white font-bold uppercase tracking-wider border-2 border-white rounded-xl text-lg hover:bg-white/10 transition-colors"
+            className="px-8 py-4 bg-transparent text-white font-bold uppercase tracking-wider border-2 border-[var(--cartagena-green)] rounded-xl text-lg hover:bg-[var(--cartagena-green)]/20 transition-colors"
           >
             Conoce el Festival
           </a>
@@ -98,7 +119,7 @@ export const Hero = () => {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <div className="absolute bottom-28 left-1/2 -translate-x-1/2 animate-bounce z-20">
         <a
           href="#sobre"
           onClick={(e) => scrollToSection(e, '#sobre')}
