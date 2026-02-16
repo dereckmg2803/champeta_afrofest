@@ -46,14 +46,11 @@ export const Header = () => {
             data-testid="header-logo"
             className="flex items-center gap-2"
           >
-            <div className="relative">
-              <span className="font-['Titan_One'] text-xl md:text-2xl text-[var(--foreground)] uppercase tracking-tight">
-                Champeta
-              </span>
-              <span className="font-['Titan_One'] text-lg md:text-xl text-[var(--secondary)] block -mt-1">
-                AfroFest
-              </span>
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_fest-cartagena/artifacts/iboapxvi_Picture2.png"
+              alt="Champeta AfroFest"
+              className="h-12 md:h-14 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Navigation */}

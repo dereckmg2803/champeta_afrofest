@@ -36,10 +36,11 @@ export const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo */}
           <div className="flex items-center gap-2">
-            <div>
-              <span className="font-['Titan_One'] text-xl text-white uppercase block">Champeta</span>
-              <span className="font-['Titan_One'] text-lg text-[var(--secondary)] block -mt-1">AfroFest</span>
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_fest-cartagena/artifacts/iboapxvi_Picture2.png"
+              alt="Champeta AfroFest"
+              className="h-14 w-auto object-contain"
+            />
           </div>
 
           {/* Navigation */}

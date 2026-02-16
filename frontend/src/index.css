@@ -5,13 +5,22 @@
 @tailwind utilities;
 
 :root {
+  /* Colores bandera de Cartagena + mar caribeño */
+  --cartagena-green: #00A651;
+  --cartagena-yellow: #FFD700;
+  --cartagena-red: #ED1C24;
+  --cartagena-white: #FFFFFF;
+  --caribbean-blue: #87CEEB;
+  --caribbean-deep: #00B4D8;
+  
+  /* Mapeo a variables del sistema */
   --primary: #FFD700;
-  --secondary: #00E676;
-  --accent: #FF2E63;
-  --info: #00B0FF;
+  --secondary: #00A651;
+  --accent: #ED1C24;
+  --info: #00B4D8;
   --background: #F8F5F2;
   --foreground: #121212;
-  --dark-section: #1A1A1A;
+  --dark-section: #0D0D0D;
   --card: #FFFFFF;
   --muted: #EDE8E4;
 }
