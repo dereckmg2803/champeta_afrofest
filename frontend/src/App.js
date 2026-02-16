@@ -1,4 +1,5 @@
 import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { AboutFestival } from "./components/AboutFestival";
@@ -9,10 +10,16 @@ import { Tickets } from "./components/Tickets";
 import { Community } from "./components/Community";
 import { Allies } from "./components/Allies";
 import { Footer } from "./components/Footer";
+import { SubpageLayout } from "./components/SubpageLayout";
+import FestivalPage from "./pages/FestivalPage";
+import ChampetaPage from "./pages/ChampetaPage";
+import ComunidadPage from "./pages/ComunidadPage";
+import ExperienciasPage from "./pages/ExperienciasPage";
 
-function App() {
+// Landing Page Component
+const LandingPage = () => {
   return (
-    <div className="App">
+    <>
       {/* Noise overlay for texture */}
       <div className="noise-overlay" />
       
@@ -48,6 +55,27 @@ function App() {
       
       {/* Footer */}
       <Footer />
+    </>
+  );
+};
+
+function App() {
+  return (
+    <div className="App">
+      <BrowserRouter>
+        <Routes>
+          {/* Landing Page */}
+          <Route path="/" element={<LandingPage />} />
+          
+          {/* Subpages with shared layout */}
+          <Route element={<SubpageLayout />}>
+            <Route path="/festival" element={<FestivalPage />} />
+            <Route path="/champeta" element={<ChampetaPage />} />
+            <Route path="/comunidad" element={<ComunidadPage />} />
+            <Route path="/experiencias" element={<ExperienciasPage />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
     </div>
   );
 }
