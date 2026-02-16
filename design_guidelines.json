@@ -1,0 +1,156 @@
+{
+  "identity": {
+    "name": "Champeta Afrofest",
+    "tone": "Vibrant, Rhythmic, Unapologetically Caribbean, Digital Picó",
+    "core_concept": "The website is a massive, digital Picó (Sound System). It pulses, it's loud, and it's stacked with culture.",
+    "target_audience": "Champeta lovers, Cartagena locals, Afro-diaspora, cultural tourists."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Titan One, cursive",
+      "subheading": "Rubik Mono One, monospace",
+      "body": "Space Grotesk, sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl lg:text-9xl leading-none uppercase tracking-tight",
+      "h2": "text-4xl md:text-6xl uppercase tracking-tighter",
+      "h3": "text-2xl md:text-3xl font-bold uppercase",
+      "body": "text-base md:text-lg leading-relaxed",
+      "label": "text-sm font-bold uppercase tracking-widest"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Titan+One&family=Rubik+Mono+One&family=Space+Grotesk:wght@300;400;500;700&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": "#FFD700",
+      "secondary": "#00E676",
+      "accent": "#FF2E63",
+      "info": "#00B0FF",
+      "background": "#F8F5F2",
+      "foreground": "#121212",
+      "dark_section": "#1A1A1A",
+      "card": "#FFFFFF",
+      "muted": "#EDE8E4"
+    },
+    "gradients": {
+      "picó_warm": "linear-gradient(135deg, #FFD700 0%, #FF2E63 100%)",
+      "picó_cool": "linear-gradient(135deg, #00E676 0%, #00B0FF 100%)",
+      "night_party": "linear-gradient(to bottom, #1A1A1A, #121212)"
+    },
+    "usage": {
+      "hero_bg": "var(--background) relative to texture",
+      "buttons": "var(--primary) with hard shadow var(--foreground)",
+      "text_highlight": "var(--secondary)"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_padding": "py-20 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "grids": {
+      "bento_picó": "grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-fr",
+      "artist_stack": "grid grid-cols-2 md:grid-cols-4 gap-4",
+      "diagonal_split": "relative overflow-hidden"
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "px-8 py-4 bg-primary text-foreground font-bold uppercase tracking-wider border-2 border-foreground shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-y-1 hover:shadow-none transition-all duration-200",
+      "variants": {
+        "secondary": "bg-secondary text-foreground shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]",
+        "outline": "bg-transparent border-2 border-foreground text-foreground hover:bg-foreground hover:text-white"
+      }
+    },
+    "cards": {
+      "artist_card": "relative group overflow-hidden border-2 border-foreground rounded-2xl bg-white shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-all",
+      "info_card": "p-8 bg-white border-l-4 border-l-primary shadow-lg rounded-r-xl"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 bg-background/90 backdrop-blur-md border-b-2 border-foreground/10",
+      "nav_link": "text-lg font-bold uppercase hover:text-primary transition-colors cursor-pointer"
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "noise": "url('data:image/svg+xml,...') overlay opacity-5",
+      "dots": "radial-gradient(#000 1px, transparent 1px) [size:20px_20px]"
+    },
+    "effects": {
+      "neon_glow": "drop-shadow(0 0 10px var(--secondary))",
+      "rough_edge": "clip-path: polygon(0% 0%, 100% 0%, 100% 98%, 0% 100%)"
+    },
+    "animations": {
+      "marquee": "animate-marquee whitespace-nowrap",
+      "pulse_slow": "animate-pulse duration-3000",
+      "float": "animate-bounce duration-5000"
+    }
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1733601375731-72c78e9fd421?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxhZnJvLWNvbG9tYmlhbiUyMGNoYW1wZXRhJTIwZGFuY2VycyUyMGVuZXJnZXRpYyUyMGZlc3RpdmFsJTIwY3Jvd2R8ZW58MHx8fHwxNzcxMjY2NzExfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Champeta Dancer on Stage",
+      "desc": "Main hero background, energetic"
+    },
+    "textures": [
+      {
+        "url": "https://images.unsplash.com/photo-1626041293558-21fd007149d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHx2aWJyYW50JTIwY2FydGFnZW5hJTIwY29sb21iaWElMjBzdHJlZXQlMjBtdXJhbCUyMGFydCUyMGNvbG9yZnVsfGVufDB8fHx8MTc3MTI2NjcxMHww&ixlib=rb-4.1.0&q=85",
+        "category": "mural_texture",
+        "desc": "Cartagena mural texture for section backgrounds"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662368890898-9823476f5df9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHw0fHx0cm9waWNhbCUyMHBhbG0lMjBsZWF2ZXMlMjB2aXZpZCUyMGNvbG9ycyUyMHRleHR1cmUlMjBicmlnaHR8ZW58MHx8fHwxNzcxMjY2NzEzfDA&ixlib=rb-4.1.0&q=85",
+        "category": "tropical_leaf",
+        "desc": "Palm leaf overlay for corners"
+      }
+    ],
+    "artists": [
+      {
+        "name": "Kevin Florez (Placeholder)",
+        "url": "https://images.unsplash.com/photo-1735885684713-da6317cebe90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwzfHxyZWdnYWV0b24lMjBzaW5nZXIlMjBwZXJmb3JtaW5nJTIwbGl2ZWx5JTIwc3RhZ2UlMjBjb25jZXJ0fGVufDB8fHx8MTc3MTI2NjcyNHww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Mr Black (Placeholder)",
+        "url": "https://images.unsplash.com/photo-1695314286227-fb84c004b74d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxyZWdnYWV0b24lMjBzaW5nZXIlMjBwZXJmb3JtaW5nJTIwbGl2ZWx5JTIwc3RhZ2UlMjBjb25jZXJ0fGVufDB8fHx8MTc3MTI2NjcyNHww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Generic Energy",
+        "url": "https://images.unsplash.com/photo-1735885684742-39a7c835eb68?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwyfHxyZWdnYWV0b24lMjBzaW5nZXIlMjBwZXJmb3JtaW5nJTIwbGl2ZWx5JTIwc3RhZ2UlMjBjb25jZXJ0fGVufDB8fHx8MTc3MTI2NjcyNHww&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "crowd": {
+       "url": "https://images.unsplash.com/photo-1690312022107-4fb10402aee6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxhZnJvLWNvbG9tYmlhbiUyMGNoYW1wZXRhJTIwZGFuY2VycyUyMGVuZXJnZXRpYyUyMGZlc3RpdmFsJTIwY3Jvd2R8ZW58MHx8fHwxNzcxMjY2NzExfDA&ixlib=rb-4.1.0&q=85",
+       "desc": "Crowd shot for community section"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' and 'framer-motion' if not present.",
+    "Use 'Titan One' for all H1/H2 headings. This is non-negotiable for the Picó vibe.",
+    "Implement the 'PicóCard' component first - it's the building block of the design.",
+    "The 'Lineup' section must use a CSS Grid that looks like stacked speaker boxes.",
+    "Use the mural texture image as a background blend-mode overlay on the 'Culture' section.",
+    "Ensure the 'Buy Tickets' button is always visible or sticky.",
+    "The 'Map' in the Community section can be a static illustration placeholder if no library is available, but try to use a simple SVG or vibrant div arrangement.",
+    "Use data-testid for all interactive elements (buttons, inputs, links)."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts"
+  ]
+}
