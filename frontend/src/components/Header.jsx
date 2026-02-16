@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X, Instagram } from 'lucide-react';
 
 export const Header = () => {
@@ -14,11 +15,11 @@ export const Header = () => {
   }, []);
 
   const navLinks = [
-    { href: '#inicio', label: 'Inicio' },
-    { href: '#lineup', label: 'Lineup' },
-    { href: '#experiencias', label: 'Experiencias' },
-    { href: '#cultura', label: 'Cultura' },
-    { href: '#entradas', label: 'Entradas' },
+    { href: '#inicio', label: 'Inicio', isAnchor: true },
+    { href: '/festival', label: 'Festival', isAnchor: false },
+    { href: '/champeta', label: 'Champeta', isAnchor: false },
+    { href: '/experiencias', label: 'Experiencias', isAnchor: false },
+    { href: '#entradas', label: 'Entradas', isAnchor: true },
   ];
 
   const scrollToSection = (e, href) => {
@@ -56,16 +57,28 @@ export const Header = () => {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={(e) => scrollToSection(e, link.href)}
-                data-testid={`nav-${link.label.toLowerCase()}`}
-                className="text-sm font-bold uppercase tracking-wider text-[var(--foreground)] hover:text-[var(--primary)] transition-colors relative group"
-              >
-                {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--primary)] group-hover:w-full transition-[width] duration-300" />
-              </a>
+              link.isAnchor ? (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={(e) => scrollToSection(e, link.href)}
+                  data-testid={`nav-${link.label.toLowerCase()}`}
+                  className="text-sm font-bold uppercase tracking-wider text-[var(--foreground)] hover:text-[var(--cartagena-yellow)] transition-colors relative group"
+                >
+                  {link.label}
+                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--cartagena-yellow)] group-hover:w-full transition-[width] duration-300" />
+                </a>
+              ) : (
+                <Link
+                  key={link.href}
+                  to={link.href}
+                  data-testid={`nav-${link.label.toLowerCase()}`}
+                  className="text-sm font-bold uppercase tracking-wider text-[var(--foreground)] hover:text-[var(--cartagena-yellow)] transition-colors relative group"
+                >
+                  {link.label}
+                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--cartagena-yellow)] group-hover:w-full transition-[width] duration-300" />
+                </Link>
+              )
             ))}
           </div>
 
@@ -110,16 +123,29 @@ export const Header = () => {
       >
         <div className="flex flex-col p-6 gap-6">
           {navLinks.map((link, index) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={(e) => scrollToSection(e, link.href)}
-              data-testid={`mobile-nav-${link.label.toLowerCase()}`}
-              className="text-2xl font-['Titan_One'] uppercase text-[var(--foreground)] hover:text-[var(--primary)] transition-colors"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              {link.label}
-            </a>
+            link.isAnchor ? (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={(e) => scrollToSection(e, link.href)}
+                data-testid={`mobile-nav-${link.label.toLowerCase()}`}
+                className="text-2xl font-['Titan_One'] uppercase text-[var(--foreground)] hover:text-[var(--cartagena-yellow)] transition-colors"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                to={link.href}
+                onClick={() => setIsMobileMenuOpen(false)}
+                data-testid={`mobile-nav-${link.label.toLowerCase()}`}
+                className="text-2xl font-['Titan_One'] uppercase text-[var(--foreground)] hover:text-[var(--cartagena-yellow)] transition-colors"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                {link.label}
+              </Link>
+            )
           ))}
           <hr className="border-[var(--foreground)]/20" />
           <a
