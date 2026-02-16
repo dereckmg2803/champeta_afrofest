@@ -5,28 +5,28 @@ export const Lineup = () => {
       time: '12:30 PM',
       stage: 'Escenario Principal',
       image: 'https://images.unsplash.com/photo-1735885684713-da6317cebe90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwzfHxyZWdnYWV0b24lMjBzaW5nZXIlMjBwZXJmb3JtaW5nJTIwbGl2ZWx5JTIwc3RhZ2UlMjBjb25jZXJ0fGVufDB8fHx8MTc3MTI2NjcyNHww&ixlib=rb-4.1.0&q=85',
-      color: 'var(--primary)'
+      color: 'var(--cartagena-yellow)'
     },
     {
       name: 'Mr. Black',
       time: '3:00 PM',
       stage: 'Escenario A',
       image: 'https://images.unsplash.com/photo-1695314286227-fb84c004b74d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxyZWdnYWV0b24lMjBzaW5nZXIlMjBwZXJmb3JtaW5nJTIwbGl2ZWx5JTIwc3RhZ2UlMjBjb25jZXJ0fGVufDB8fHx8MTc3MTI2NjcyNHww&ixlib=rb-4.1.0&q=85',
-      color: 'var(--secondary)'
+      color: 'var(--cartagena-green)'
     },
     {
       name: 'Zaider',
       time: '11:30 PM',
       stage: 'Escenario A',
       image: 'https://images.unsplash.com/photo-1735885684742-39a7c835eb68?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwyfHxyZWdnYWV0b24lMjBzaW5nZXIlMjBwZXJmb3JtaW5nJTIwbGl2ZWx5JTIwc3RhZ2UlMjBjb25jZXJ0fGVufDB8fHx8MTc3MTI2NjcyNHww&ixlib=rb-4.1.0&q=85',
-      color: 'var(--accent)'
+      color: 'var(--cartagena-red)'
     },
     {
       name: 'Lil Silvio & El Vega',
       time: '12:00 PM',
       stage: 'Escenario A',
       image: 'https://images.unsplash.com/photo-1690312022107-4fb10402aee6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxhZnJvLWNvbG9tYmlhbiUyMGNoYW1wZXRhJTIwZGFuY2VycyUyMGVuZXJnZXRpYyUyMGZlc3RpdmFsJTIwY3Jvd2R8ZW58MHx8fHwxNzcxMjY2NzExfDA&ixlib=rb-4.1.0&q=85',
-      color: 'var(--info)'
+      color: 'var(--caribbean-deep)'
     }
   ];
 
@@ -107,7 +107,7 @@ export const Lineup = () => {
         <div className="text-center mt-12">
           <button
             data-testid="lineup-cta"
-            className="px-8 py-4 bg-[var(--primary)] text-[var(--foreground)] font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl hover:bg-[var(--primary)]/90 transition-colors"
+            className="px-8 py-4 bg-[var(--cartagena-yellow)] text-[var(--foreground)] font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl hover:bg-[var(--cartagena-yellow)]/90 transition-colors"
           >
             Ver Todo el Lineup
           </button>
