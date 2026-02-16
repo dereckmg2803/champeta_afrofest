@@ -50,14 +50,14 @@ export const Lineup = () => {
       <div className="container-festival relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 bg-[var(--secondary)] text-[var(--foreground)] font-bold uppercase text-sm tracking-widest rounded-lg mb-4">
+          <span className="inline-block px-4 py-2 bg-[var(--cartagena-green)] text-white font-bold uppercase text-sm tracking-widest rounded-lg mb-4 border-2 border-[var(--foreground)]">
             Lineup
           </span>
           <h2 
             data-testid="lineup-title"
             className="font-['Titan_One'] text-4xl md:text-5xl lg:text-6xl uppercase text-[var(--foreground)] mb-4"
           >
-            ¡Prepárate para <span className="text-[var(--accent)]">Vibrar</span>!
+            ¡Prepárate para <span className="text-[var(--cartagena-red)]">Vibrar</span>!
           </h2>
           <p className="text-[var(--foreground)]/70 text-base md:text-lg max-w-2xl mx-auto">
             Los artistas más icónicos de la champeta reunidos en un solo lugar
