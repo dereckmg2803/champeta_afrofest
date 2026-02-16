@@ -23,7 +23,7 @@ export const Hero = () => {
           backgroundImage: `url('https://images.unsplash.com/photo-1733601375731-72c78e9fd421?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxhZnJvLWNvbG9tYmlhbiUyMGNoYW1wZXRhJTIwZGFuY2VycyUyMGVuZXJnZXRpYyUyMGZlc3RpdmFsJTIwY3Jvd2R8ZW58MHx8fHwxNzcxMjY2NzExfDA&ixlib=rb-4.1.0&q=85')`
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[var(--foreground)]/80 via-[var(--foreground)]/60 to-[var(--foreground)]/90" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[var(--foreground)]/85 via-[var(--foreground)]/70 to-[var(--foreground)]/95" />
       </div>
 
       {/* Decorative vinyl discs */}
@@ -53,15 +53,37 @@ export const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 container-festival text-center px-4">
-        {/* Official Logo */}
+        {/* Title with Cartagena flag colors - styled like the logo */}
         <div className="mb-6 animate-fade-in-up">
-          <img 
-            src="https://customer-assets.emergentagent.com/job_fest-cartagena/artifacts/iboapxvi_Picture2.png"
-            alt="Champeta AfroFest"
-            data-testid="hero-logo"
-            className="h-32 sm:h-40 md:h-48 lg:h-56 w-auto mx-auto drop-shadow-2xl"
-            style={{ filter: 'drop-shadow(0 0 20px rgba(0,0,0,0.5))' }}
-          />
+          <h1 
+            data-testid="hero-title"
+            className="font-['Titan_One'] text-5xl sm:text-6xl md:text-7xl lg:text-8xl uppercase leading-none"
+          >
+            <span 
+              className="block"
+              style={{ 
+                color: 'var(--cartagena-green)',
+                textShadow: '3px 3px 0 var(--cartagena-yellow), 6px 6px 0 var(--foreground)',
+                WebkitTextStroke: '2px var(--cartagena-yellow)'
+              }}
+            >
+              Champeta
+            </span>
+            <span 
+              className="block -mt-2 md:-mt-4"
+              style={{ 
+                color: 'var(--cartagena-red)',
+                textShadow: '3px 3px 0 var(--cartagena-yellow), 6px 6px 0 var(--foreground)',
+                WebkitTextStroke: '1px var(--cartagena-yellow)'
+              }}
+            >
+              AfroFest
+            </span>
+          </h1>
+          {/* Decorative sparkle like in the logo */}
+          <div className="flex justify-center -mt-2">
+            <Sparkle size={28} color="white" />
+          </div>
         </div>
 
         {/* Tagline */}
