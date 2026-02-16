@@ -59,7 +59,8 @@ export const Hero = () => {
             src="https://customer-assets.emergentagent.com/job_fest-cartagena/artifacts/iboapxvi_Picture2.png"
             alt="Champeta AfroFest"
             data-testid="hero-logo"
-            className="h-40 sm:h-52 md:h-64 lg:h-72 w-auto mx-auto drop-shadow-2xl"
+            className="h-32 sm:h-40 md:h-48 lg:h-56 w-auto mx-auto drop-shadow-2xl"
+            style={{ filter: 'drop-shadow(0 0 20px rgba(0,0,0,0.5))' }}
           />
         </div>
 
