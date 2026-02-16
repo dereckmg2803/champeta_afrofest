@@ -31,28 +31,29 @@ export const Allies = () => {
             data-testid="allies-title"
             className="font-['Titan_One'] text-4xl md:text-5xl lg:text-6xl uppercase text-[var(--foreground)] mb-4"
           >
-            Socios & <span className="text-[var(--secondary)]">Aliados</span>
+            Socios & <span className="text-[var(--cartagena-green)]">Aliados</span>
           </h2>
           <p className="text-[var(--foreground)]/70 text-base md:text-lg">
-            Contáctanos y ayuda a crecer el <span className="text-[var(--accent)] font-bold">movimiento</span>
+            Contáctanos y ayuda a crecer el <span className="text-[var(--cartagena-red)] font-bold">movimiento</span>
           </p>
         </div>
 
         {/* Logo call to action */}
-        <div className="flex items-center justify-center gap-4 mb-12">
-          <div className="flex items-center gap-2">
-            <span className="font-['Titan_One'] text-xl text-[var(--foreground)] uppercase">Champeta</span>
-            <span className="font-['Titan_One'] text-lg text-[var(--secondary)]">AfroFest</span>
-          </div>
-          <span className="text-[var(--foreground)]/50">|</span>
-          <p className="text-sm md:text-base text-[var(--foreground)]">
-            La <span className="font-bold">COMUNIDAD</span> hace posible el <span className="font-bold text-[var(--accent)]">FESTIVAL</span>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+          <img 
+            src="https://customer-assets.emergentagent.com/job_fest-cartagena/artifacts/iboapxvi_Picture2.png"
+            alt="Champeta AfroFest"
+            className="h-16 w-auto object-contain"
+          />
+          <span className="text-[var(--foreground)]/50 hidden sm:block">|</span>
+          <p className="text-sm md:text-base text-[var(--foreground)] text-center sm:text-left">
+            La <span className="font-bold">COMUNIDAD</span> hace posible el <span className="font-bold text-[var(--cartagena-red)]">FESTIVAL</span>
           </p>
         </div>
 
         {/* CTA Text */}
         <p className="text-center text-[var(--foreground)]/70 mb-8">
-          ¿Quieres ser aliado de Champeta AfroFest? Apoya la <span className="text-[var(--secondary)] font-bold">CHAMPETA AFROCARIBEÑA</span>
+          ¿Quieres ser aliado de Champeta AfroFest? Apoya la <span className="text-[var(--cartagena-green)] font-bold">CHAMPETA AFROCARIBEÑA</span>
         </p>
 
         {/* Allies Grid */}
@@ -88,7 +89,7 @@ export const Allies = () => {
               document.querySelector('#comunidad')?.scrollIntoView({ behavior: 'smooth' });
             }}
             data-testid="allies-cta"
-            className="inline-block px-8 py-4 bg-[var(--secondary)] text-[var(--foreground)] font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl hover:bg-[var(--secondary)]/90 transition-colors"
+            className="inline-block px-8 py-4 bg-[var(--cartagena-green)] text-white font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl hover:bg-[var(--cartagena-green)]/90 transition-colors"
           >
             Contáctanos
           </a>
