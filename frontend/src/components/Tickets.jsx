@@ -5,7 +5,7 @@ export const Tickets = () => {
     {
       name: 'Early Bird',
       price: '$49',
-      color: 'var(--secondary)',
+      color: 'var(--cartagena-green)',
       icon: Check,
       features: [
         'Acceso general al festival',
@@ -18,7 +18,7 @@ export const Tickets = () => {
     {
       name: 'General',
       price: '$69',
-      color: 'var(--primary)',
+      color: 'var(--cartagena-yellow)',
       icon: Star,
       features: [
         'Acceso general al festival',
@@ -32,7 +32,7 @@ export const Tickets = () => {
     {
       name: 'VIP Imperio',
       price: '$119',
-      color: 'var(--accent)',
+      color: 'var(--cartagena-red)',
       icon: Crown,
       features: [
         'Acceso VIP a todas las áreas',
@@ -64,14 +64,14 @@ export const Tickets = () => {
       <div className="container-festival relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 bg-[var(--accent)] text-white font-bold uppercase text-sm tracking-widest rounded-lg mb-4">
+          <span className="inline-block px-4 py-2 bg-[var(--cartagena-red)] text-white font-bold uppercase text-sm tracking-widest rounded-lg mb-4 border-2 border-[var(--foreground)]">
             Entradas
           </span>
           <h2 
             data-testid="tickets-title"
             className="font-['Titan_One'] text-4xl md:text-5xl lg:text-6xl uppercase text-[var(--foreground)] mb-4"
           >
-            Cultura & <span className="text-[var(--secondary)]">Gastronomía</span>
+            Cultura & <span className="text-[var(--cartagena-green)]">Gastronomía</span>
           </h2>
           <p className="text-[var(--foreground)]/70 text-base md:text-lg">
             ¡Sabor Caribeño Único!
