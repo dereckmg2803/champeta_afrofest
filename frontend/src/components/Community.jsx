@@ -81,14 +81,14 @@ export const Community = () => {
       <div className="container-festival relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 bg-[var(--secondary)] text-[var(--foreground)] font-bold uppercase text-sm tracking-widest rounded-lg mb-4">
+          <span className="inline-block px-4 py-2 bg-[var(--cartagena-green)] text-white font-bold uppercase text-sm tracking-widest rounded-lg mb-4 border-2 border-[var(--cartagena-yellow)]">
             Comunidad & Diáspora
           </span>
           <h2 
             data-testid="community-title"
             className="font-['Titan_One'] text-4xl md:text-5xl lg:text-6xl uppercase text-white mb-4"
           >
-            Unimos <span className="text-[var(--primary)]">Cartagena</span> con el <span className="text-[var(--secondary)]">Mundo</span>
+            Unimos <span className="text-[var(--cartagena-yellow)]">Cartagena</span> con el <span className="text-[var(--cartagena-green)]">Mundo</span>
           </h2>
         </div>
 
@@ -308,7 +308,7 @@ export const Community = () => {
                 <button
                   type="submit"
                   data-testid="form-submit"
-                  className="w-full px-8 py-4 bg-[var(--secondary)] text-[var(--foreground)] font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl hover:bg-[var(--secondary)]/90 transition-colors"
+                  className="w-full mt-6 px-8 py-4 bg-[var(--cartagena-green)] text-white font-bold uppercase tracking-wider border-2 border-[var(--foreground)] pico-shadow rounded-xl hover:bg-[var(--cartagena-green)]/90 transition-colors"
                 >
                   Enviar
                 </button>
